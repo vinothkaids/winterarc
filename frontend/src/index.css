@@ -1,11 +1,19 @@
 :root {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #202938;
-  background: #f7f8fa;
+  font-family: "DM Sans", "Avenir Next", Avenir, sans-serif;
+  color: #28352c;
+  background: #fffefa;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 html,
@@ -15,4 +23,8 @@ body,
   min-width: 320px;
   min-height: 100%;
   margin: 0;
+}
+
+body {
+  min-height: 100vh;
 }
