@@ -2,6 +2,15 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Backend
+
+The Express API is in `Backend`. Install its dependencies with `npm install`, set
+`MONGO_URL` in `Backend/.env` to your MongoDB connection string, then run
+`npm start` from the `Backend` directory. The API listens on port 3000.
+
+`frontend/eventloop.js` is a standalone example showing synchronous logs,
+promise callbacks, and a timer callback.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
